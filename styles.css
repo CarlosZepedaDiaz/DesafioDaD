@@ -1,0 +1,427 @@
+/* ===== RESET Y CONFIGURACIÓN BÁSICA ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.main-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    color: #4a5568;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.main-header p {
+    font-size: 1.2rem;
+    color: #718096;
+    margin-bottom: 1.5rem;
+}
+
+/* ===== BARRA DE PROGRESO ===== */
+.progress-bar {
+    width: 100%;
+    max-width: 500px;
+    height: 20px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    margin: 1rem auto;
+    overflow: hidden;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #48bb78, #38a169);
+    width: 0%;
+    transition: width 0.5s ease;
+    border-radius: 10px;
+}
+
+.progress-text {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* ===== NAVEGACIÓN DE ETAPAS ===== */
+.stage-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+}
+
+.stage-btn {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid transparent;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #4a5568;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stage-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    background: white;
+}
+
+.stage-btn.active {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-color: #667eea;
+}
+
+.stage-btn.completed {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+    color: white;
+    border-color: #48bb78;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.stage {
+    display: none;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.stage.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== HEADER DE ETAPA ===== */
+.stage-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.stage-header h2 {
+    font-size: 2rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.stage-description {
+    font-size: 1.1rem;
+    color: #718096;
+    font-style: italic;
+}
+
+/* ===== CONTENEDOR DEL DESAFÍO ===== */
+.challenge-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+    .challenge-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== INSTRUCCIONES ===== */
+.instructions {
+    background: #f7fafc;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.instructions h3 {
+    color: #2d3748;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.instructions h4 {
+    color: #4a5568;
+    margin: 1.5rem 0 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+.instructions ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.instructions li {
+    background: white;
+    margin: 0.5rem 0;
+    padding: 0.8rem;
+    border-radius: 5px;
+    border-left: 3px solid #48bb78;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.instructions code {
+    background: #edf2f7;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #e53e3e;
+    font-weight: 600;
+}
+
+/* ===== ÁREA DE TRABAJO ===== */
+.workspace {
+    background: #2d3748;
+    padding: 1.5rem;
+    border-radius: 10px;
+    color: white;
+}
+
+.workspace h4 {
+    color: #e2e8f0;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.code-area {
+    background: #1a202c;
+    border: 2px dashed #4a5568;
+    border-radius: 8px;
+    padding: 1.5rem;
+    min-height: 200px;
+    font-family: 'Courier New', monospace;
+    color: #e2e8f0;
+    line-height: 1.5;
+}
+
+.placeholder {
+    color: #718096;
+    font-style: italic;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+/* ===== BOTONES ===== */
+.check-btn {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(72, 187, 120, 0.3);
+    display: block;
+    margin: 2rem auto;
+}
+
+.check-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(72, 187, 120, 0.4);
+}
+
+.check-btn:active {
+    transform: translateY(0);
+}
+
+/* ===== FEEDBACK ===== */
+.feedback {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    display: none;
+}
+
+.feedback.success {
+    background: #c6f6d5;
+    color: #22543d;
+    border: 2px solid #48bb78;
+    display: block;
+}
+
+.feedback.error {
+    background: #fed7d7;
+    color: #742a2a;
+    border: 2px solid #e53e3e;
+    display: block;
+}
+
+/* ===== SECCIÓN DE FELICITACIONES ===== */
+.congrats-container {
+    text-align: center;
+    padding: 3rem;
+}
+
+.congrats-container h2 {
+    font-size: 3rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+}
+
+.congrats-container p {
+    font-size: 1.3rem;
+    color: #4a5568;
+    margin-bottom: 1rem;
+}
+
+.achievement-badge {
+    display: inline-flex;
+    align-items: center;
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    margin: 2rem 0;
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.3);
+}
+
+.badge-icon {
+    font-size: 2rem;
+    margin-right: 0.5rem;
+}
+
+.badge-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #744210;
+}
+
+.restart-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.restart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== FOOTER ===== */
+.main-footer {
+    background: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    color: #4a5568;
+}
+
+.main-footer p {
+    margin: 0.5rem 0;
+}
+
+/* ===== ANIMACIONES ADICIONALES ===== */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.stage-btn.active {
+    animation: pulse 2s infinite;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .main-header h1 {
+        font-size: 2rem;
+    }
+    
+    .stage-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .stage-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .stage {
+        padding: 1rem;
+    }
+    
+    .stage-header h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header {
+        padding: 1rem;
+    }
+    
+    .main-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .instructions,
+    .workspace {
+        padding: 1rem;
+    }
+    
+    .code-area {
+        min-height: 150px;
+        padding: 1rem;
+    }
+}

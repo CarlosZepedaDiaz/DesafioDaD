@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de Solución - Desafío Web</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: #f5f5f5;
+        }
+        .example-section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .example-title {
+            color: #2d3748;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .code-example {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        .code-example pre {
+            margin: 0;
+            white-space: pre-wrap;
+        }
+        .demo-area {
+            border: 2px dashed #667eea;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            background: #f7fafc;
+        }
+        .note {
+            background: #e6fffa;
+            border-left: 4px solid #38b2ac;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📚 Ejemplos de Solución - Desafío Web Progresivo</h1>
+        <p><strong>Para Profesores:</strong> Estos son ejemplos de soluciones que los estudiantes pueden implementar en cada etapa.</p>
+    </header>
+
+    <!-- ETAPA 1: HTML BÁSICO -->
+    <section class="example-section">
+        <h2 class="example-title">🏗️ Etapa 1: HTML Básico - Ejemplos de Solución</h2>
+        
+        <div class="note">
+            <strong>💡 Nota para Profesores:</strong> Los estudiantes pueden usar cualquiera de estos enfoques o crear sus propias variaciones.
+        </div>
+
+        <h3>Ejemplo 1: Artículo sobre Tecnología</h3>
+        <div class="code-example">
+            <pre>&lt;article&gt;
+    &lt;h1&gt;El Futuro del Diseño Web&lt;/h1&gt;
+    &lt;h2&gt;Tendencias que Cambiarán la Industria&lt;/h2&gt;
+    
+    &lt;p&gt;El diseño web está evolucionando constantemente, incorporando nuevas tecnologías y enfoques que mejoran la experiencia del usuario.&lt;/p&gt;
+    
+    &lt;p&gt;Las animaciones CSS, el diseño responsivo y la interactividad con JavaScript son fundamentales en el desarrollo moderno.&lt;/p&gt;
+    
+    &lt;h3&gt;Tecnologías Principales:&lt;/h3&gt;
+    &lt;ol&gt;
+        &lt;li&gt;HTML5 para estructura semántica&lt;/li&gt;
+        &lt;li&gt;CSS3 para estilos y animaciones&lt;/li&gt;
+        &lt;li&gt;JavaScript para interactividad&lt;/li&gt;
+    &lt;/ol&gt;
+    
+    &lt;img src="https://via.placeholder.com/400x200/667eea/ffffff?text=Diseño+Web" alt="Imagen representativa del diseño web moderno"&gt;
+    
+    &lt;p&gt;Para aprender más sobre diseño web, visita &lt;a href="https://developer.mozilla.org" target="_blank"&gt;MDN Web Docs&lt;/a&gt;.&lt;/p&gt;
+&lt;/article&gt;</pre>
+        </div>
+
+        <h3>Ejemplo 2: Artículo Personal</h3>
+        <div class="code-example">
+            <pre>&lt;article&gt;
+    &lt;h1&gt;Mi Experiencia Aprendiendo Diseño Digital&lt;/h1&gt;
+    &lt;h2&gt;Un Viaje de Creatividad y Tecnología&lt;/h2&gt;
+    
+    &lt;p&gt;Cuando comencé mis estudios en diseño y animación digital, no imaginaba lo fascinante que sería combinar arte y tecnología.&lt;/p&gt;
+    
+    &lt;p&gt;Cada día descubro nuevas herramientas y técnicas que me permiten expresar mi creatividad de formas innovadoras.&lt;/p&gt;
+    
+    &lt;h3&gt;Mis Herramientas Favoritas:&lt;/h3&gt;
+    &lt;ol&gt;
+        &lt;li&gt;Adobe Creative Suite para diseño gráfico&lt;/li&gt;
+        &lt;li&gt;Figma para prototipado web&lt;/li&gt;
+        &lt;li&gt;Visual Studio Code para programación&lt;/li&gt;
+    &lt;/ol&gt;
+    
+    &lt;img src="https://via.placeholder.com/400x200/48bb78/ffffff?text=Creatividad+Digital" alt="Representación de la creatividad digital"&gt;
+    
+    &lt;p&gt;Mi portafolio está disponible en &lt;a href="https://github.com" target="_blank"&gt;GitHub&lt;/a&gt; para que puedan ver mis proyectos.&lt;/p&gt;
+&lt;/article&gt;</pre>
+        </div>
+    </section>
+
+    <!-- ETAPA 2: CSS STYLING -->
+    <section class="example-section">
+        <h2 class="example-title">🎨 Etapa 2: CSS Styling - Ejemplos de Solución</h2>
+        
+        <h3>Ejemplo 1: Estilo Moderno y Colorido</h3>
+        <div class="code-example">
+            <pre>/* Cambiar el fondo de la página */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Estilizar el título principal */
+h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5rem;
+    color: #2d3748;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Añadir espaciado a los párrafos */
+p {
+    padding: 1rem;
+    margin: 1.5rem 0;
+    background: rgba(255,255,255,0.9);
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* Efecto hover en enlaces */
+a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #4c51bf;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}</pre>
+        </div>
+
+        <h3>Ejemplo 2: Estilo Minimalista</h3>
+        <div class="code-example">
+            <pre>/* Fondo suave y elegante */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #343a40;
+}
+
+/* Título con tipografía moderna */
+h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: #495057;
+    margin: 2rem 0;
+}
+
+/* Espaciado y estilo de párrafos */
+p {
+    padding: 1.2rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid #007bff;
+}
+
+/* Enlaces con efecto sutil */
+a {
+    color: #007bff;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #0056b3;
+    background-color: rgba(0,123,255,0.1);
+    padding: 2px 4px;
+    border-radius: 3px;
+}</pre>
+        </div>
+    </section>
+
+    <!-- ETAPA 3: LAYOUTS -->
+    <section class="example-section">
+        <h2 class="example-title">📐 Etapa 3: Layouts y Flexbox - Ejemplos de Solución</h2>
+        
+        <h3>Ejemplo: Tarjetas con Flexbox</h3>
+        <div class="code-example">
+            <pre>/* HTML sugerido */
+&lt;div class="cards-container"&gt;
+    &lt;div class="card"&gt;
+        &lt;h3&gt;Tarjeta 1&lt;/h3&gt;
+        &lt;p&gt;Contenido de la primera tarjeta&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="card"&gt;
+        &lt;h3&gt;Tarjeta 2&lt;/h3&gt;
+        &lt;p&gt;Contenido de la segunda tarjeta&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="card"&gt;
+        &lt;h3&gt;Tarjeta 3&lt;/h3&gt;
+        &lt;p&gt;Contenido de la tercera tarjeta&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+/* CSS para el layout */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+}</pre>
+        </div>
+    </section>
+
+    <!-- ETAPA 4: ANIMACIONES -->
+    <section class="example-section">
+        <h2 class="example-title">✨ Etapa 4: Animaciones CSS - Ejemplos de Solución</h2>
+        
+        <h3>Ejemplo: Conjunto de Animaciones</h3>
+        <div class="code-example">
+            <pre>/* Animación de rotación continua */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rotating-element {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    border-radius: 50%;
+    animation: rotate 3s linear infinite;
+    margin: 2rem auto;
+}
+
+/* Transición suave al hover */
+.smooth-button {
+    background: #667eea;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.smooth-button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Efecto fade-in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-element {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Botón con efecto de pulso */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+    }
+    70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(102, 126, 234, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0);
+    }
+}
+
+.pulse-button {
+    background: #48bb78;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    animation: pulse 2s infinite;
+}</pre>
+        </div>
+    </section>
+
+    <!-- ETAPA 5: JAVASCRIPT -->
+    <section class="example-section">
+        <h2 class="example-title">⚡ Etapa 5: JavaScript - Ejemplos de Solución</h2>
+        
+        <h3>Ejemplo: Funcionalidades Interactivas</h3>
+        <div class="code-example">
+            <pre>/* HTML sugerido */
+&lt;div id="interactive-demo"&gt;
+    &lt;button id="counterBtn"&gt;Contador: 0&lt;/button&gt;
+    &lt;button id="colorBtn"&gt;Cambiar Color&lt;/button&gt;
+    &lt;button id="toggleBtn"&gt;Mostrar/Ocultar&lt;/button&gt;
+    &lt;div id="toggleContent" style="display: block;"&gt;
+        &lt;p&gt;¡Este contenido se puede mostrar u ocultar!&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;form id="simpleForm"&gt;
+        &lt;input type="text" id="nameInput" placeholder="Tu nombre" required&gt;
+        &lt;button type="submit"&gt;Validar&lt;/button&gt;
+    &lt;/form&gt;
+    &lt;div id="formMessage"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+/* JavaScript */
+// Contador que aumenta al hacer clic
+let count = 0;
+const counterBtn = document.getElementById('counterBtn');
+
+counterBtn.addEventListener('click', function() {
+    count++;
+    this.textContent = `Contador: ${count}`;
+    
+    // Efecto visual al incrementar
+    this.style.transform = 'scale(1.1)';
+    setTimeout(() => {
+        this.style.transform = 'scale(1)';
+    }, 150);
+});
+
+// Cambio de color aleatorio
+const colorBtn = document.getElementById('colorBtn');
+const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#ffeaa7', '#dda0dd'];
+
+colorBtn.addEventListener('click', function() {
+    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    document.body.style.backgroundColor = randomColor;
+    
+    // Mensaje de confirmación
+    console.log(`Color cambiado a: ${randomColor}`);
+});
+
+// Toggle mostrar/ocultar contenido
+const toggleBtn = document.getElementById('toggleBtn');
+const toggleContent = document.getElementById('toggleContent');
+
+toggleBtn.addEventListener('click', function() {
+    if (toggleContent.style.display === 'none') {
+        toggleContent.style.display = 'block';
+        this.textContent = 'Ocultar';
+    } else {
+        toggleContent.style.display = 'none';
+        this.textContent = 'Mostrar';
+    }
+});
+
+// Validación simple de formulario
+const form = document.getElementById('simpleForm');
+const nameInput = document.getElementById('nameInput');
+const formMessage = document.getElementById('formMessage');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const name = nameInput.value.trim();
+    
+    if (name.length < 2) {
+        formMessage.textContent = '❌ El nombre debe tener al menos 2 caracteres';
+        formMessage.style.color = 'red';
+    } else {
+        formMessage.textContent = `✅ ¡Hola ${name}! Formulario válido.`;
+        formMessage.style.color = 'green';
+        nameInput.value = ''; // Limpiar el campo
+    }
+});</pre>
+        </div>
+    </section>
+
+    <footer style="text-align: center; margin-top: 3rem; padding: 2rem; background: #2d3748; color: white; border-radius: 10px;">
+        <h3>📝 Notas para Profesores</h3>
+        <p>Estos ejemplos son <strong>sugerencias</strong>. Los estudiantes pueden ser creativos y usar diferentes enfoques.</p>
+        <p>Lo importante es que cumplan con los <strong>conceptos clave</strong> de cada etapa.</p>
+        <p><strong>¡Fomenten la experimentación y la creatividad!</strong> 🚀</p>
+    </footer>
+</body>
+</html>

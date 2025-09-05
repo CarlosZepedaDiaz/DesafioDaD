@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Web Progresivo - Diseño y Animación Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con información del desafío -->
+    <!-- ESTUDIANTES: Observen cómo se estructura un header semántico -->
+    <header class="main-header">
+        <h1>🎨 Desafío Web Progresivo</h1>
+        <p>Completa cada etapa para dominar HTML, CSS y JavaScript</p>
+        
+        <!-- Barra de progreso visual que se actualiza con JavaScript -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="progress-text" id="progressText">Progreso: 0/5 etapas completadas</span>
+    </header>
+
+    <!-- Navegación entre etapas -->
+    <!-- ESTUDIANTES: Noten el uso de data-attributes para JavaScript -->
+    <nav class="stage-nav">
+        <button class="stage-btn active" data-stage="1">Etapa 1: HTML Básico</button>
+        <button class="stage-btn" data-stage="2">Etapa 2: CSS Styling</button>
+        <button class="stage-btn" data-stage="3">Etapa 3: Layouts</button>
+        <button class="stage-btn" data-stage="4">Etapa 4: Animaciones</button>
+        <button class="stage-btn" data-stage="5">Etapa 5: JavaScript</button>
+    </nav>
+
+    <!-- Contenedor principal -->
+    <main class="main-content">
+        <!-- ETAPA 1: HTML Básico -->
+        <section class="stage active" id="stage1">
+            <div class="stage-header">
+                <h2>🏗️ Etapa 1: Estructura HTML Básica</h2>
+                <p class="stage-description">Aprende a crear la estructura semántica de una página web</p>
+            </div>
+            
+            <div class="challenge-container">
+                <div class="instructions">
+                    <h3>📋 Tu Misión:</h3>
+                    <ul>
+                        <li>Crea un artículo con título, subtítulo y párrafos</li>
+                        <li>Añade una lista ordenada con 3 elementos</li>
+                        <li>Inserta una imagen con texto alternativo</li>
+                        <li>Crea un enlace a tu sitio web favorito</li>
+                    </ul>
+                    
+                    <h4>💡 Pistas:</h4>
+                    <ul>
+                        <li>Usa <code>&lt;article&gt;</code> para el contenido principal</li>
+                        <li>Utiliza <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code> para títulos</li>
+                        <li>No olvides el atributo <code>alt</code> en las imágenes</li>
+                    </ul>
+                </div>
+                
+                <div class="workspace">
+                    <h4>✏️ Tu código aquí:</h4>
+                    <!-- ESTUDIANTES: Esta área es EDITABLE - pueden escribir directamente aquí -->
+                    <!-- Ejemplo de lo que pueden escribir: -->
+                    <!-- <article> -->
+                    <!--   <h1>Mi Título Principal</h1> -->
+                    <!--   <h2>Mi Subtítulo</h2> -->
+                    <!--   <p>Este es un párrafo de ejemplo...</p> -->
+                    <!-- </article> -->
+                    <div class="code-area" id="htmlWorkspace">
+                        <p class="placeholder">Escribe tu código HTML aquí...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="check-btn" onclick="checkStage1()">✅ Verificar Etapa 1</button>
+            <div class="feedback" id="feedback1"></div>
+        </section>
+
+        <!-- ETAPA 2: CSS Styling -->
+        <section class="stage" id="stage2">
+            <div class="stage-header">
+                <h2>🎨 Etapa 2: Estilización con CSS</h2>
+                <p class="stage-description">Dale vida a tu HTML con colores, fuentes y espaciado</p>
+            </div>
+            
+            <div class="challenge-container">
+                <div class="instructions">
+                    <h3>📋 Tu Misión:</h3>
+                    <ul>
+                        <li>Cambia el color de fondo de la página</li>
+                        <li>Modifica la fuente del título principal</li>
+                        <li>Añade padding y margin a los elementos</li>
+                        <li>Crea un efecto hover en los enlaces</li>
+                    </ul>
+                    
+                    <h4>💡 Pistas:</h4>
+                    <ul>
+                        <li>Usa <code>background-color</code> para el fondo</li>
+                        <li>Experimenta con <code>font-family</code> y <code>font-size</code></li>
+                        <li>El selector <code>:hover</code> crea efectos interactivos</li>
+                    </ul>
+                </div>
+                
+                <div class="workspace">
+                    <h4>✏️ Tu CSS aquí:</h4>
+                    <div class="code-area" id="cssWorkspace">
+                        <p class="placeholder">Escribe tu código CSS aquí...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="check-btn" onclick="checkStage2()">✅ Verificar Etapa 2</button>
+            <div class="feedback" id="feedback2"></div>
+        </section>
+
+        <!-- ETAPA 3: Layouts -->
+        <section class="stage" id="stage3">
+            <div class="stage-header">
+                <h2>📐 Etapa 3: Layouts y Flexbox</h2>
+                <p class="stage-description">Organiza elementos con Flexbox y Grid</p>
+            </div>
+            
+            <div class="challenge-container">
+                <div class="instructions">
+                    <h3>📋 Tu Misión:</h3>
+                    <ul>
+                        <li>Crea un contenedor con 3 tarjetas en fila</li>
+                        <li>Usa Flexbox para centrar contenido</li>
+                        <li>Haz que las tarjetas sean responsivas</li>
+                        <li>Añade sombras a las tarjetas</li>
+                    </ul>
+                    
+                    <h4>💡 Pistas:</h4>
+                    <ul>
+                        <li><code>display: flex</code> activa Flexbox</li>
+                        <li><code>justify-content</code> y <code>align-items</code> centran elementos</li>
+                        <li><code>box-shadow</code> crea sombras elegantes</li>
+                    </ul>
+                </div>
+                
+                <div class="workspace">
+                    <h4>✏️ Tu código aquí:</h4>
+                    <div class="code-area" id="layoutWorkspace">
+                        <p class="placeholder">Crea tu layout con Flexbox...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="check-btn" onclick="checkStage3()">✅ Verificar Etapa 3</button>
+            <div class="feedback" id="feedback3"></div>
+        </section>
+
+        <!-- ETAPA 4: Animaciones -->
+        <section class="stage" id="stage4">
+            <div class="stage-header">
+                <h2>✨ Etapa 4: Animaciones CSS</h2>
+                <p class="stage-description">Añade movimiento y vida a tus elementos</p>
+            </div>
+            
+            <div class="challenge-container">
+                <div class="instructions">
+                    <h3>📋 Tu Misión:</h3>
+                    <ul>
+                        <li>Crea una animación de rotación continua</li>
+                        <li>Añade una transición suave al hover</li>
+                        <li>Implementa un efecto de fade-in</li>
+                        <li>Crea un botón que pulse al hacer clic</li>
+                    </ul>
+                    
+                    <h4>💡 Pistas:</h4>
+                    <ul>
+                        <li><code>@keyframes</code> define animaciones personalizadas</li>
+                        <li><code>transition</code> suaviza cambios de propiedades</li>
+                        <li><code>transform</code> permite rotaciones y escalas</li>
+                    </ul>
+                </div>
+                
+                <div class="workspace">
+                    <h4>✏️ Tu código aquí:</h4>
+                    <div class="code-area" id="animationWorkspace">
+                        <p class="placeholder">Crea tus animaciones CSS...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="check-btn" onclick="checkStage4()">✅ Verificar Etapa 4</button>
+            <div class="feedback" id="feedback4"></div>
+        </section>
+
+        <!-- ETAPA 5: JavaScript -->
+        <section class="stage" id="stage5">
+            <div class="stage-header">
+                <h2>⚡ Etapa 5: Interactividad con JavaScript</h2>
+                <p class="stage-description">Haz tu sitio web interactivo y dinámico</p>
+            </div>
+            
+            <div class="challenge-container">
+                <div class="instructions">
+                    <h3>📋 Tu Misión:</h3>
+                    <ul>
+                        <li>Crea un contador que aumente al hacer clic</li>
+                        <li>Implementa un cambio de color aleatorio</li>
+                        <li>Añade validación a un formulario simple</li>
+                        <li>Crea un efecto de mostrar/ocultar contenido</li>
+                    </ul>
+                    
+                    <h4>💡 Pistas:</h4>
+                    <ul>
+                        <li><code>addEventListener</code> detecta eventos</li>
+                        <li><code>document.getElementById</code> selecciona elementos</li>
+                        <li><code>Math.random()</code> genera números aleatorios</li>
+                    </ul>
+                </div>
+                
+                <div class="workspace">
+                    <h4>✏️ Tu código aquí:</h4>
+                    <div class="code-area" id="jsWorkspace">
+                        <p class="placeholder">Escribe tu código JavaScript...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="check-btn" onclick="checkStage5()">✅ Verificar Etapa 5</button>
+            <div class="feedback" id="feedback5"></div>
+        </section>
+
+        <!-- Sección de Felicitaciones -->
+        <section class="stage" id="congratulations" style="display: none;">
+            <div class="congrats-container">
+                <h2>🎉 ¡Felicitaciones!</h2>
+                <p>Has completado todas las etapas del desafío web progresivo.</p>
+                <p>Ahora tienes las habilidades básicas en HTML, CSS y JavaScript.</p>
+                <div class="achievement-badge">
+                    <span class="badge-icon">🏆</span>
+                    <span class="badge-text">Desarrollador Web Junior</span>
+                </div>
+                <button class="restart-btn" onclick="restartChallenge()">🔄 Reiniciar Desafío</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>💡 Desafío creado para estudiantes de Diseño y Animación Digital</p>
+        <p>¡Sigue practicando y experimentando con tu código!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
